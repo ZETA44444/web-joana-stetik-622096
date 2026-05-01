@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Joana StetiK - Centro de estética profesional en L'Ametlla de Mar, Tarragona. Tratamientos faciales, corporales, manicura y más. Valoración 4.9/5 en Google. ¡Reserva tu cita!">
+    <meta name="keywords" content="centro estética, belleza, tratamientos faciales, manicura, pedicura, L'Ametlla de Mar, Tarragona, peeling corporal, masajes">
+    <meta name="author" content="Joana StetiK">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:title" content="Joana StetiK - Centro de Estética en L'Ametlla de Mar">
+    <meta property="og:description" content="Tu centro de estética de confianza con valoración 4.9/5. Tratamientos personalizados para tu bienestar y belleza.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://www.joanastetik.com">
+    
+    <title>Joana StetiK | Centro de Estética Profesional en L'Ametlla de Mar, Tarragona</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Joana StetiK",
+        "description": "Centro de estética profesional especializado en tratamientos faciales, corporales, manicura y pedicura.",
+        "image": "https://www.joanastetik.com/logo.png",
+        "telephone": "+34 877 01 12 15",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Carrer Sant Joan, 52",
+            "addressLocality": "L'Ametlla de Mar",
+            "addressRegion": "Tarragona",
+            "postalCode": "43860",
+            "addressCountry": "ES"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "40.8847",
+            "longitude": "0.8011"
+        },
+        "url": "https://www.joanastetik.com",
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Thursday", "Friday"],
+                "opens": "09:30",
+                "closes": "13:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Thursday", "Friday"],
+                "opens": "16:30",
+                "closes": "19:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "10:00",
+                "closes": "13:00"
+            }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "83",
+            "bestRating": "5"
+        },
+        "priceRange": "€€",
+        "paymentAccepted": "Cash, Credit Card",
+        "currenciesAccepted": "EUR"
+    }
+    </script>
+    
+    <style>
+        :root {
+            --color-primary: #C4A484;
+            --color-primary-dark: #A68B6A;
+            --color-secondary: #F8E8E0;
+            --color-accent: #D4AF37;
+            --color-accent-light: #F5E6C8;
+            --color-text: #4A4A4A;
+            --color-text-light: #7A7A7A;
+            --color-white: #FFFFFF;
+            --color-cream: #FDF9F6;
+            --color-rose: #E8D4D4;
+            --color-rose-dark: #C9A9A9;
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Montserrat', sans-serif;
+            --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --shadow-medium: 0 8px 30px rgba(0, 0, 0, 0.12);
+            --shadow-strong: 0 15px 50px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s ease;
+            --border-radius: 12px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text);
+            line-height: 1.6;
+            background-color: var(--color-cream);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.3;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+        
+        .header.scrolled {
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-size: 24px;
+            color: var(--color-white);
+            font-weight: 700;
+        }
+        
+        .logo-text {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-text);
+        }
+        
+        .logo-text span {
+            color: var(--color-primary);
+        }
+        
+        .nav-desktop {
+            display: none;
+        }
+        
+        .nav-desktop ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+        
+        .nav-desktop a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-text);
+            position: relative;
+            padding: 5px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .nav-desktop a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+            transition: var(--transition);
+        }
+        
+        .nav-desktop a:hover::after {
+            width: 100%;
+        }
+        
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 10px;
+            z-index: 1001;
+        }
+        
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: var(--color-primary);
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+        
+        .nav-mobile {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(135deg, var(--color-white), var(--color-secondary));
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+        }
+        
+        .nav-mobile.active {
+            right: 0;
+        }
+        
+        .nav-mobile ul {
+            list-style: none;
+            text-align: center;
+        }
+        
+        .nav-mobile li {
+            margin: 25px 0;
+        }
+        
+        .nav-mobile a {
+            font-size: 1.5rem;
+            font-family: var(--font-heading);
+            color: var(--color-text);
+            font-weight: 500;
+        }
+        
+        .nav-mobile a:hover {
+            color: var(--color-primary);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-cream) 50%, var(--color-rose) 100%);
+            padding: 120px 20px 80px;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -30%;
+            width: 80%;
+            height: 150%;
+            background: radial-gradient(circle, var(--color-accent-light) 0%, transparent 70%);
+            opacity: 0.5;
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -20%;
+            width: 60%;
+            height: 100%;
+            background: radial-gradient(circle, var(--color-rose) 0%, transparent 70%);
+            opacity: 0.4;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(5deg); }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 800px;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--color-white);
+            padding: 10px 20px;
+            border-radius: 50px;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 30px;
+            animation: fadeInDown 1s ease;
+        }
+        
+        .hero-badge-stars {
+            color: var(--color-accent);
+            font-size: 1.1rem;
+        }
+        
+        .hero-badge-text {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--color-text);
+        }
+        
+        .hero-badge-reviews {
+            font-size: 0.8rem;
+            color: var(--color-text-light);
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--color-text);
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        
+        .hero h1 span {
+            color: var(--color-primary);
+            display: block;
+            font-size: 3rem;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--color-text-light);
+            margin-bottom: 15px;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+        
+        .hero-location {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95rem;
+            color: var(--color-text-light);
+            margin-bottom: 40px;
+            animation: fadeInUp 1s ease 0.5s both;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            color: var(--color-white);
+            box-shadow: 0 8px 25px rgba(196, 164, 132, 0.4);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(196, 164, 132, 0.5);
+        }
+        
+        .btn-secondary {
+            background: var(--color-white);
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--color-primary);
+            color: var(--color-white);
+        }
+        
+        /* Google Rating Badge */
+        .google-badge {
+            position: fixed;
+            top: 120px;
+            right: 20px;
+            background: var(--color-white);
+            padding: 15px 20px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-medium);
+            z-index: 100;
+            text-align: center;
+            animation: slideInRight 1s ease 1s both;
+            display: none;
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .google-badge-rating {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--color-text);
+        }
+        
+        .google-badge-stars {
+            color: var(--color-accent);
+            font-size: 1rem;
+            margin: 5px 0;
+        }
+        
+        .google-badge-text {
+            font-size: 0.75rem;
+            color: var(--color-text-light);
+        }
+        
+        /* Section Styles */
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-label {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+        
+        .section-title {
+            font-size: 2rem;
+            color: var(--color-text);
+            margin-bottom: 15px;
+        }
+        
+        .section-divider {
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+            margin: 0 auto;
+            border-radius: 3px;
+        }
+        
+        /* Services Section */
+        .services {
+            background: var(--color-white);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+        }
+        
+        .service-card {
+            background: var(--color-cream);
+            border-radius: var(--border-radius);
+            padding: 35px 25px;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--color-secondary), var(--color-rose));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+            transition: var(--transition);
+        }
+        
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            transform: scale(1.1);
+        }
+        
+        .service-title {
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            color: var(--color-text);
+        }
+        
+        .service-description {
+            font-size: 0.9rem;
+            color: var(--color-text-light);
+            line-height: 1.7;
+        }
+        
+        /* About Section */
+        .about {
+            background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-cream) 100%);
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .about-image {
+            position: relative;
+        }
+        
+        .about-image-main {
+            width: 100%;
+            height: 350px;
+            background: linear-gradient(135deg, var(--color-rose), var(--color-primary));
+            border-radius: var(--border-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about-image-main::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 60%);
+            animation: shimmer 3s ease infinite;
+        }
+        
+        @keyframes shimmer {
+            0%, 100% { transform: translate(-10%, -10%); }
+            50% { transform: translate(10%, 10%); }
+        }
+        
+        .about-experience-badge {
+            position: absolute;
+            bottom: -20px;
+            right: 20px;
+            background: var(--color-white);
+            padding: 20px 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-medium);
+            text-align: center;
+        }
+        
+        .about-experience-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            font-family: var(--font-heading);
+        }
+        
+        .about-experience-text {
+            font-size: 0.8rem;
+            color: var(--color-text-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--color-text);
+        }
+        
+        .about-text p {
+            color: var(--color-text-light);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .about-values {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .about-value {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            color: var(--color-text);
+        }
+        
+        .about-value-icon {
+            width: 35px;
+            height: 35px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-white);
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        
+        /* Stats Section */
+        .stats {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            padding: 60px 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+        
+        .stat-item {
+            color: var(--color-white);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            font-family: var(--font-heading);
+            margin-bottom: 5px;
+        }
+        
+        .stat-text {
+            font-size: 0.85rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Reviews Section */
+        .reviews {
+            background: var(--color-white);
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+        }
+        
+        .review-card {
+            background: var(--color-cream);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .review-quote {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-size: 3rem;
+            color: var(--color-primary);
+            opacity: 0.2;
+            font-family: serif;
+        }
+        
+        .review-stars {
+            color: var(--color-accent);
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+        
+        .review-text {
+            font-size: 0.95rem;
+            color: var(--color-text);
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .review-avatar {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-white);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        
+        .review-name {
+            font-weight: 600;
+            color: var(--color-text);
+            font-size: 0.95rem;
+        }
+        
+        .review-source {
+            font-size: 0.8rem;
+            color: var(--color-text-light);
+        }
+        
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-cream) 100%);
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+        
+        .contact-info {
+            order: 2;
+        }
+        
+        .contact-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--color-text);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-white);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-details h4 {
+            font-size: 1rem;
+            color: var(--color-text);
+            margin-bottom: 5px;
+            font-family: var(--font-body);
+            font-weight: 600;
+        }
+        
+        .contact-details p,
+        .contact-details a {
+            font-size: 0.95rem;
+            color: var(--color-text-light);
+            line-height: 1.6;
+        }
+        
+        .contact-details a:hover {
+            color: var(--color-primary);
+        }
+        
+        .contact-form-container {
+            order: 1;
+        }
+        
+        .contact-form {
+            background: var(--color-white);
+            padding: 35px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .contact-form h3 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            color: var(--color-text);
+            text-align: center;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-text);
+            margin-bottom: 8px;
+        }
+        
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid var(--color-secondary);
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            transition: var(--transition);
+            background: var(--color-cream);
+        }
+        
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            background: var(--color-white);
+        }
+        
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .form-submit {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            color: var(--color-white);
+            border: none;
+            border-radius: 50px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(196, 164, 132, 0.4);
+        }
+        
+        /* Map */
+        .map-container {
+            margin-top: 40px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--color-text);
+            color: var(--color-white);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-brand {
+            text-align: center;
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        
+        .footer-logo-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            color: var(--color-white);
+            font-weight: 700;
+        }
+        
+        .footer-logo-text {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 600;
+        }
+        
+        .footer-description {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            line-height: 1.7;
+            max-width: 300px;
+            margin: 0 auto;
+        }
+        
+        .footer-section h4 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--color-primary);
+            text-align: center;
+        }
+        
+        .footer-hours {
+            list-style: none;
+        }
+        
+        .footer-hours li {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+        }
+        
+        .footer-hours li:last-child {
+            border-bottom: none;
+        }
+        
+        .footer-hours .day {
+            opacity: 0.8;
+        }
+        
+        .footer-hours .time {
+            color: var(--color-primary);
+        }
+        
+        .footer-hours .closed {
+            color: var(--color-rose-dark);
+        }
+        
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .footer-social a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+        
+        .footer-social a:hover {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 25px;
+            text-align: center;
+        }
+        
+        .footer-bottom p {
+            font-size: 0.85rem;
+            opacity: 0.7;
+            margin-bottom: 10px;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            font-size: 0.85rem;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            opacity: 1;
+            color: var(--color-primary);
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.5);
+        }
+        
+        .whatsapp-btn svg {
+            width: 32px;
+            height: 32px;
+            fill: white;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 4px 30px rgba(37, 211, 102, 0.6); }
+            100% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); }
+        }
+        
+        /* Responsive - Tablet */
+        @media (min-width: 768px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .hero h1 span {
+                font-size: 3.5rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: row;
+            }
+            
+            .google-badge {
+                display: block;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .about-image-main {
+                height: 400px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .contact-info {
+                order: 1;
+            }
+            
+            .contact-form-container {
+                order: 2;
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(3, 1fr);
+                text-align: left;
+            }
+            
+            .footer-brand {
+                text-align: left;
+            }
+            
+            .footer-logo {
+                justify-content: flex-start;
+            }
+            
+            .footer-description {
+                margin: 0;
+            }
+            
+            .footer-section h4 {
+                text-align: left;
+            }
+            
+            .footer-social {
+                justify-content: flex-start;
+            }
+        }
+        
+        /* Responsive - Desktop */
+        @media (min-width: 1024px) {
+            .nav-desktop {
+                display: block;
+            }
+            
+            .hamburger {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .hero h1 span {
+                font-size: 4rem;
+            }
+            
+            .section {
+                padding: 100px 0;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .about-image-main {
+                height: 450px;
+            }
+            
+            .stat-number {
+                font-size: 3.5rem;
+            }
+            
+            .reviews-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .map-container iframe {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">JS</div>
+                <div class="logo-text">Joana <span>StetiK</span></div>
+            </a>
+            
+            <nav class="nav-desktop">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#resenas">Reseñas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        
+        <nav class="nav-mobile" id="navMobile">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Google Badge -->
+    <div class="google-badge">
+        <div class="google-badge-rating">4.9</div>
+        <div class="google-badge-stars">★★★★★</div>
+        <div class="google-badge-text">83 reseñas en Google</div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="hero-badge-stars">★★★★★</span>
+                <span class="hero-badge-text">4.9/5</span>
+                <span class="hero-badge-reviews">(83 reseñas)</span>
+            </div>
+            
+            <h1>Centro de Estética<span>Joana StetiK</span></h1>
+            
+            <p class="hero-subtitle">Tu espacio de bienestar y belleza en L'Ametlla de Mar</p>
+            
+            <p class="hero-location">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Carrer Sant Joan, 52, L'Ametlla de Mar, Tarragona
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="tel:+34877011215" class="btn btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    Reserva tu cita
+                </a>
+                <a href="#servicios" class="btn btn-secondary">
+                    Ver servicios
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="section services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nuestros Servicios</span>
+                <h2 class="section-title">Tratamientos Especializados</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3 class="service-title">Tratamientos Faciales</h3>
+                    <p class="service-description">Limpiezas profundas, hidrataciones y tratamientos anti-edad personalizados para cada tipo de piel.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">💅</div>
+                    <h3 class="service-title">Manicura y Pedicura</h3>
+                    <p class="service-description">Manicura semipermanente, diseños creativos y tratamientos completos para uñas perfectas.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🌿</div>
+                    <h3 class="service-title">Peeling Corporal</h3>
+                    <p class="service-description">Exfoliación profunda que renueva tu piel, dejándola suave y preparada para cualquier tratamiento.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">💆</div>
+                    <h3 class="service-title">Masajes Relajantes</h3>
+                    <p class="service-description">Masajes terapéuticos y relajantes que alivian tensiones y te transportan a un estado de bienestar total.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🌸</div>
+                    <h3 class="service-title">Depilación</h3>
+                    <p class="service-description">Técnicas avanzadas de depilación con cera y otros métodos para una piel suave y duradera.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">👁️</div>
+                    <h3 class="service-title">Pestañas y Cejas</h3>
+                    <p class="service-description">Diseño de cejas, tinte, lifting de pestañas y extensiones para una mirada impactante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="section about" id="nosotros">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Conócenos</span>
+                <h2 class="section-title">Sobre Joana StetiK</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-image-main">🌺</div>
+                    <div class="about-experience-badge">
+                        <div class="about-experience-number">10+</div>
+                        <div class="about-experience-text">Años de experiencia</div>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <h3>Tu espacio de belleza y bienestar en L'Ametlla de Mar</h3>
+                    <p>En Joana StetiK creemos que cada persona merece sentirse especial. Nuestro centro de estética combina un ambiente acogedor y relajante con los tratamientos más innovadores del sector.</p>
+                    <p>Joana, nuestra fundadora, es reconocida por su trabajo detallado, preciso y delicado. Con amplia experiencia internacional, ofrece un trato personalizado que hace que cada cliente se sienta único.</p>
+                    <p>Nuestro local, impecable y moderno, está diseñado para que disfrutes de una experiencia de relax desde el momento en que entras. ¡Te esperamos!</p>
+                    
+                    <div class="about-values">
+                        <div class="about-value">
+                            <div class="about-value-icon">✓</div>
+                            <span>Profesionalidad</span>
+                        </div>
+                        <div class="about-value">
+                            <div class="about-value-icon">✓</div>
+                            <span>Trato personalizado</span>
+                        </div>
+                        <div class="about-value">
+                            <div class="about-value-icon">✓</div>
+                            <span>Productos premium</span>
+                        </div>
+                        <div class="about-value">
+                            <div class="about-value-icon">✓</div>
+                            <span>Ambiente relajante</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1500">1500+</div>
+                    <div class="stat-text">Clientes felices</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.9</div>
+                    <div class="stat-text">Valoración Google</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">83</div>
+                    <div class="stat-text">Reseñas positivas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-text">Años experiencia</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Reviews Section -->
+    <section class="section reviews" id="resenas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Testimonios</span>
+                <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Excelente experiencia de principio a fin. El local sorprende solo entrar! Es impecable, nuevo, acogedor y con una atmósfera muy relajante. Joana es muy profesional."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">CB</div>
+                        <div>
+                            <div class="review-name">Cristina Buisán</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Gran experiència amb el tractament de peeling corporal! Et prepara la pell per a l'estiu i la deixa súper suau. La Joana és una gran professional, amable i atenta."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">RO</div>
+                        <div>
+                            <div class="review-name">Roser Olivella</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Ich bin 54 Jahre und habe schon sehr viele Kosmetikerinen besucht. Joana ist zweifelslos die Beste. Sie arbeitet sehr detalliert, ist präzise, zärtlich..."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">SS</div>
+                        <div>
+                            <div class="review-name">Sandra Schäppi</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Siempre voy a este centro a cuidar mi piel y hoy he probado el peeling con masaje corporal. Ha sido la experiencia más relajante que he tenido hasta ahora."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">LB</div>
+                        <div>
+                            <div class="review-name">Lara Brull Vila</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Muy satisfecho, trato muy personal y profesional con mimo y atención. Sin duda volveré a repetir. ¡Muy recomendable!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">MZ</div>
+                        <div>
+                            <div class="review-name">Masha Zaal</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"La Joana és molt delicada i professional, super agradable el seu tracte! Sempre surto encantada del centre. 100% recomanable!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">PE</div>
+                        <div>
+                            <div class="review-name">Paula Estrada Llambrich</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="section contact" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contacto</span>
+                <h2 class="section-title">Reserva tu cita</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de contacto</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Teléfono</h4>
+                            <a href="tel:+34877011215">+34 877 01 12 15</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Dirección</h4>
+                            <p>Carrer Sant Joan, 52<br>43860 L'Ametlla de Mar<br>Tarragona, España</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Horario</h4>
+                            <p>Lun, Mar, Jue, Vie: 9:30-13:00 / 16:30-19:00<br>Sáb: 10:00-13:00<br>Mié y Dom: Cerrado</p>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.google.com/maps/search/?api=1&query=Joana%20StetiK&query_place_id=ChIJB6J9fM8WoRIRE3le_gfIIKg" target="_blank" class="btn btn-primary" style="margin-top: 20px;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        Ver en Google Maps
+                    </a>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" action="#" method="POST">
+                        <h3>Solicita información</h3>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Tu nombre" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="Tu teléfono" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="Tu email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-
